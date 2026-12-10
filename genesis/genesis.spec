@@ -6,7 +6,7 @@ Release:        0%{?dist}
 Summary:        GENESIS molecular dynamics simulation engine
 
 License:        GPLv2
-URL:            https://github.com/MDSPACE-toolkit/mdspace-genesis
+URL:            https://github.com/CryoMD/cryomd-genesis
 Source0:        %{url}/archive/refs/tags/%{version}.tar.gz
 
 BuildRequires:  gcc
@@ -34,7 +34,7 @@ dynamics simulation package designed for biomolecular systems. This build is
 compatible with MDSPACE and includes the required Fortran configuration flags.
 
 %prep
-%autosetup -n mdspace-genesis-%{version}
+%autosetup -n cryomd-genesis-%{version}
 
 %build
 export PATH="%{_libdir}/openmpi/bin:$PATH"
