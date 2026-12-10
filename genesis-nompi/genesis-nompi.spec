@@ -5,7 +5,7 @@ Release:        0%{?dist}
 Summary:        GENESIS molecular dynamics simulation engine without MPI
 
 License:        GPLv2
-URL:            https://github.com/MDSPACE-toolkit/mdspace-genesis
+URL:            https://github.com/CryoMD/cryomd-genesis
 Source0:        %{url}/archive/refs/tags/%{version}.tar.gz
 
 BuildRequires:  gcc
@@ -28,7 +28,7 @@ dynamics simulation package designed for biomolecular systems.  This build is
 configured with --disable-mpi and does not require an MPI implementation.
 
 %prep
-%autosetup -n mdspace-genesis-%{version}
+%autosetup -n cryomd-genesis-%{version}
 
 %ifarch x86_64
 %global safe_arch_flags -march=x86-64 -mtune=generic
