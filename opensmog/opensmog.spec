@@ -1,5 +1,6 @@
 %global source_commit 5271c0490dff09fab665fb432d776ae23c4af0d1
 %global debug_package %{nil}
+%global _build_id_links none
 %global __strip /bin/true
 %global __requires_exclude_from ^%{_libexecdir}/opensmog/.*$
 
