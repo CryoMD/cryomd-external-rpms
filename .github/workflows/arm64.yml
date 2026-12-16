@@ -70,6 +70,11 @@ jobs:
             arch: x86_64
             runner: ubuntu-24.04
 
+          - component: openmartini
+            spec: openmartini/openmartini.spec
+            arch: x86_64
+            runner: ubuntu-24.04
+
           # aarch64
           - component: elnemo
             spec: elnemo/elnemo.spec
@@ -118,6 +123,11 @@ jobs:
 
           - component: opensmog
             spec: opensmog/opensmog.spec
+            arch: aarch64
+            runner: ubuntu-24.04-arm
+
+          - component: openmartini
+            spec: openmartini/openmartini.spec
             arch: aarch64
             runner: ubuntu-24.04-arm
 
