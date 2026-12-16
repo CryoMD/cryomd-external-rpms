@@ -9,8 +9,8 @@ Release:        1%{?dist}
 Summary:        PDB structure repair tool for MDSPACE
 
 License:        GPL-3.0-or-later
-URL:            https://github.com/MDSPACE-toolkit/cs_reader
-Source0:        %{url}/archive/refs/tags/%{version}.tar.gz
+URL:            https://github.com/CryoMD/cs_reader
+Source0:        %{url}/archive/refs/heads/main.tar.gz
 
 BuildRequires:  gcc
 BuildRequires:  gcc-c++
@@ -34,7 +34,7 @@ required Python modules. Python is not required when running the installed
 program.
 
 %prep
-%autosetup -n cs_reader-%{version}
+%autosetup -n cs_reader-main
 
 %build
 python3 -m venv build-venv
