@@ -9,8 +9,8 @@ Release:        1%{?dist}
 Summary:        PDB structure repair tool for MDSPACE
 
 License:        GPL-3.0-or-later
-URL:            https://github.com/MDSPACE-toolkit/cs_reader
-Source0:        %{url}/archive/refs/tags/%{version}.tar.gz
+URL:            https://github.com/CryoMD/cs_reader
+Source0:        %{url}/archive/refs/heads/main.tar.gz
 
 BuildRequires:  gcc
 BuildRequires:  gcc-c++
@@ -33,7 +33,7 @@ The executable is compiled with Nuitka and includes its private Python
 runtime and required Python modules. Python is not required at runtime.
 
 %prep
-%autosetup -n cs_reader-%{version}
+%autosetup -n cs_reader-main
 
 %build
 python3.11 -m venv build-venv

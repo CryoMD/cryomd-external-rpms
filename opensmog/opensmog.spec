@@ -1,4 +1,3 @@
-%global source_commit 5271c0490dff09fab665fb432d776ae23c4af0d1
 %global debug_package %{nil}
 %global _build_id_links none
 %global __strip /bin/true
@@ -11,7 +10,7 @@ Summary:        OpenMM system builder for SMOG 2 models
 
 License:        GPL-3.0-or-later AND MIT AND BSD-3-Clause
 URL:            https://github.com/CryoMD/cs_reader
-Source0:        https://raw.githubusercontent.com/CryoMD/cs_reader/%{source_commit}/opensmog.py
+Source0:        %{url}/archive/refs/heads/main.tar.gz
 
 BuildRequires:  gcc
 BuildRequires:  gcc-c++
@@ -32,8 +31,7 @@ The executable is compiled with Nuitka and includes its private Python
 runtime and required Python modules.
 
 %prep
-%setup -q -c -T
-cp "%{SOURCE0}" opensmog.py
+%autosetup -n cs_reader-main
 
 %build
 python3.11 -m venv build-venv
